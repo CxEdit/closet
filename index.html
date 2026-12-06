@@ -50,11 +50,11 @@ body.ro .wr{display:none}
 #zm{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#141816;color:#f1ece3}
 #zm::backdrop{background:#000}
 #zwrap{display:flex;flex-direction:column;height:100%;overflow:hidden}
-#zhd{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;padding-top:calc(12px + env(safe-area-inset-top,0px));font-weight:700}
+#zhd{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;padding:12px 18px;padding-top:calc(12px + env(safe-area-inset-top,0px));font-weight:700}
 #zbody{flex:1;min-height:0;display:flex}
 #zst{flex:1 1 0;min-width:0;min-height:0;display:flex;flex-direction:column;padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}
 #zmb{flex:1;min-height:0;display:flex;overflow:auto;touch-action:pan-x pan-y}
-#zctl{display:flex;justify-content:center;align-items:center;gap:10px;padding:4px 10px 10px}
+#zctl{display:flex;justify-content:center;align-items:center;gap:10px}#zti{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#zx{justify-self:end}
 .zb{background:#2a332e;color:#f1ece3;border:0;border-radius:10px;padding:10px 18px;font:inherit;font-size:16px;cursor:pointer}
 #zside{width:320px;overflow:auto;-webkit-overflow-scrolling:touch;padding:16px 16px calc(40px + env(safe-area-inset-bottom,0px));border-left:1px solid #2a332e;font-size:14px}
 #zside.hide{display:none}
@@ -88,7 +88,7 @@ body.ro .wr{display:none}
 <section id="p" class="hide"><h2>Clients</h2><p class="sub">点击客户查看她的衣橱，并为她搭配。</p><div id="plist"></div></section>
 <p class="sub" style="margin-top:36px"><button class="chip hide" id="delacc">删除我的账号和全部数据</button> <a href="#" id="pv2">隐私说明</a></p></main>
 <div id="auth"><div id="au-box"><h1 style="font-size:48px">WARDROBE</h1><p class="sub" id="au-t">登录</p><input id="au-nm" class="hide" placeholder="姓名"><input id="au-em" type="email" placeholder="邮箱" autocomplete="email"><input id="au-pw" type="password" placeholder="密码（至少 6 位）" autocomplete="current-password"><label id="au-okl" class="hide"><input id="au-ok" type="checkbox">我已阅读并同意<a href="#" id="au-pv">隐私说明</a></label><button class="btn red" id="au-go" style="width:100%;margin-top:8px">登录</button><p><button class="chip" id="au-sw">没有账号？注册</button></p></div></div>
-<dialog id="zm"><div id="zwrap"><div id="zhd"><span id="zti"></span><button class="zb" id="zx">关闭</button></div><div id="zbody"><div id="zst"><div id="zctl"><button class="zb" id="zout">−</button><button class="zb" id="zpct">100%</button><button class="zb" id="zin">＋</button></div><div id="zmb"></div></div><aside id="zside" class="hide"></aside></div></div></dialog>
+<dialog id="zm"><div id="zwrap"><div id="zhd"><span id="zti"></span><div id="zctl"><button class="zb" id="zout">−</button><button class="zb" id="zpct">100%</button><button class="zb" id="zin">＋</button></div><button class="zb" id="zx">关闭</button></div><div id="zbody"><div id="zst"><div id="zmb"></div></div><aside id="zside" class="hide"></aside></div></div></dialog>
 <dialog id="pk"><form method="dialog"><h2>选择单品</h2><div id="pkg" class="grid" style="grid-template-columns:repeat(3,1fr);max-height:60vh;overflow:auto"></div><button class="btn" style="margin-top:10px">取消</button></form></dialog>
 <dialog id="pvd"><form method="dialog"><h2>Privacy notice</h2><p style="font-size:13px">We store your email, name, the photos and details of the pieces you add, your outfits, wear history and chat messages. They are kept in a private cloud database and file storage (Supabase). Photos are not public: only you and your stylist can see them. We use this only to organize your closet and for your stylist to give you advice. Please avoid showing faces, addresses or other personal details in photos. You can permanently delete your account and all your data at any time with the “Delete my account and all data” button at the bottom of the page. Questions? Ask your stylist.</p><button class="btn">OK</button></form></dialog>
 <dialog id="dlg"><form method="dialog" id="df">
